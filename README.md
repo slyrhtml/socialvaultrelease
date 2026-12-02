@@ -1,22 +1,27 @@
 <div align="center">
   
-  <img src="https://raw.githubusercontent.com/bluebillshtml/socialvaultrelease/main/logo.png" alt="Social Vault" width="120" height="120">
+  <img src="https://raw.githubusercontent.com/slyrhtml/socialvaultrelease/main/logo.png" alt="Social Vault" width="120" height="120">
   
   # Social Vault
   
   ### The Ultimate Social Media Content Manager
   
-  [![Latest Release](https://img.shields.io/github/v/release/bluebillshtml/socialvaultrelease?style=for-the-badge&logo=github&label=Latest%20Version)](https://github.com/bluebillshtml/socialvaultrelease/releases/latest)
-  [![Downloads](https://img.shields.io/github/downloads/bluebillshtml/socialvaultrelease/total?style=for-the-badge&logo=github&label=Total%20Downloads)](https://github.com/bluebillshtml/socialvaultrelease/releases)
-  [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue?style=for-the-badge&logo=electron)](https://github.com/bluebillshtml/socialvaultrelease/releases/latest)
+  [![Latest Release](https://img.shields.io/github/v/release/slyrhtml/socialvaultrelease?style=for-the-badge&logo=github&label=Latest%20Version)](https://github.com/slyrhtml/socialvaultrelease/releases/latest)
+  [![Downloads](https://img.shields.io/github/downloads/slyrhtml/socialvaultrelease/total?style=for-the-badge&logo=github&label=Total%20Downloads)](https://github.com/slyrhtml/socialvaultrelease/releases)
+  [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue?style=for-the-badge&logo=electron)](https://github.com/slyrhtml/socialvaultrelease/releases/latest)
   
   <br>
   
-  [📥 Download Latest](https://github.com/bluebillshtml/socialvaultrelease/releases/latest) · [🌐 Visit Website](https://socialvault.org) · [💬 Discord](https://discord.gg/dSunkBPB)
+  ⏸ **Downloads temporarily paused for maintenance** · [🌐 Visit Website](https://socialvault.org) · [💬 Discord](https://discord.gg/dSunkBPB)
   
 </div>
 
 ---
+
+> [!WARNING]
+> **Downloads are temporarily paused for scheduled maintenance.**
+> We are working on the Social Vault desktop app and will re-open downloads shortly.
+> Existing installs keep working. Please check back soon, or follow [socialvault.org](https://socialvault.org) for updates.
 
 ## ✨ Features
 
@@ -70,6 +75,8 @@ Your privacy matters to us:
 ---
 
 ## 📦 Installation
+
+> Downloads are paused during maintenance. These instructions apply once new builds are published.
 
 ### Windows
 1. Download `SocialVault-x.x.x-Windows-x64-Setup.exe`
