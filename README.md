@@ -12,20 +12,54 @@
   [![Downloads](https://img.shields.io/github/downloads/slyrhtml/socialvaultrelease/total?style=for-the-badge&logo=github&label=Total%20Downloads)](https://github.com/slyrhtml/socialvaultrelease/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue?style=for-the-badge&logo=electron)](#installation)
 
-[Website](https://socialvault.org) · [Releases](https://github.com/slyrhtml/socialvaultrelease/releases) · [Installation](#installation) · [Support](#support)
+[Website](https://socialvault.org) · [Screens](#screens) · [Features](#features) · [Installation](#installation) · [Releases](https://github.com/slyrhtml/socialvaultrelease/releases) · [Support](#support)
 
 </div>
 
 > [!WARNING]
 > **Desktop downloads are paused for maintenance.** Existing installs keep working. Check [socialvault.org](https://socialvault.org) for updates. The installation guide below applies when downloads resume.
 
-SocialVault brings downloads, a searchable media library, editing, and upscaling into one desktop app. This repository contains the official installers and release notes.
+SocialVault is a desktop app for saving videos and audio, managing downloaded media, and preparing files for editing. This repository contains the official installers and release notes.
+
+<p align="center">
+<a href="media/download.webp"><img src="https://raw.githubusercontent.com/slyrhtml/socialvaultrelease/main/media/download.webp" alt="SocialVault Download screen with its URL input, supported sources, and recent files in The Vault." width="100%"></a>
+</p>
+
+The desktop interface, shown with sample media. Select any screenshot to view it at full size.
 
 ## Latest release
 
 [**v1.1.8 — The Brand & Vault Experience Update**](https://github.com/slyrhtml/socialvaultrelease/releases/tag/v1.1.8) updates the app's branding and improves Vault filtering, tag selection, and thumbnails.
 
 Recent releases also added sequential batch downloads, audio support, and fixes for download history and media previews. See the [release history](https://github.com/slyrhtml/socialvaultrelease/releases) for the changes in each version.
+
+## Screens
+
+### The Vault
+
+Search saved files by title, creator, or tag. Switch between grid and list views, filter by source or media type, and mark favorites. The list view shows file details and tags alongside thumbnails.
+
+<p align="center">
+<a href="media/vault.webp"><img src="https://raw.githubusercontent.com/slyrhtml/socialvaultrelease/main/media/vault.webp" alt="The Vault in list view with six sample files, platform filters, favorites, tags, and a search field." width="100%"></a>
+</p>
+
+### Quick Edit
+
+Import a clip or open one from The Vault. Choose an aspect ratio, adjust crop position, rotation, and color, then set the export format and quality. Presets cover TikTok, Shorts, and Reels. Some app versions label this section **Agent**.
+
+<p align="center">
+<a href="media/quick-edit.webp"><img src="https://raw.githubusercontent.com/slyrhtml/socialvaultrelease/main/media/quick-edit.webp" alt="Quick Edit with a sample flower video loaded, playback controls, aspect ratios, and adjustment sliders." width="100%"></a>
+</p>
+
+### Upscaler
+
+Load an image or video, compare the original with the preview, and choose a scale and output settings. Video processing offers FFmpeg scaling and optional Real-ESRGAN models. The screenshot shows the preview before export.
+
+<p align="center">
+<a href="media/upscaler.webp"><img src="https://raw.githubusercontent.com/slyrhtml/socialvaultrelease/main/media/upscaler.webp" alt="Upscaler showing a gecko photograph in the original and preview panels, with scale and export settings alongside it." width="100%"></a>
+</p>
+
+Screenshots are captured from the app renderer with an example account and sample files. [Capture notes and media credits](media/README.md).
 
 ## Features
 
