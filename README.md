@@ -1,6 +1,10 @@
 ![SocialVault. Download, organize, and edit. The desktop Overview shows a sample media library and shortcuts to editing tools.][hero]
 
 <p align="center">
+  <a href="https://github.com/slyrhtml/socialvaultrelease/releases"><img alt="Total downloads" src="https://img.shields.io/github/downloads/slyrhtml/socialvaultrelease/total?style=for-the-badge&amp;logo=github&amp;label=Total%20Downloads"></a>
+</p>
+
+<p align="center">
   <a href="#install"><b>Download SocialVault</b></a> &middot;
   <a href="#new-in-12">What's new</a> &middot;
   <a href="#see-it-in-action">See it in action</a> &middot;
